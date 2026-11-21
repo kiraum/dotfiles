@@ -2,6 +2,9 @@
 
 set -e
 
+# A machine with an overlay installs through it.
+[ -L ~/.dotfiles-overlay ] && exec ~/.dotfiles-overlay/install "$@"
+
 CONFIG="base.conf.yaml"
 DOTBOT_DIR="dotbot"
 
